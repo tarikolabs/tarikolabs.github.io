@@ -1,1 +1,1 @@
-# tarikokutan-debug.github.io
+# tarikolabs.github.io
